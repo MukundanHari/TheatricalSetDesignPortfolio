@@ -13,4 +13,4 @@ have at the moment.
 
 Additionally, I would like to add that one folder, titled Automata Box, is a project that I finished in 2 weeks beginning from when 
 I started this portfolio. Knowing scenic automation was an area of interest for me in technical theatre. I wished to gain experience
-in the underlying principles of it, and so my technical drawings and demonstration for my first technical designed mechanical automation project are linked in that folder.
+in the underlying principles of it, and so my technical drawings and demonstration for my first CAD mechanical automation project are linked in that folder.
