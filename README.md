@@ -12,5 +12,5 @@ a folder for ongoing progress in modeling in Fusion 360, and a technical documen
 have at the moment.
 
 Additionally, I would like to add that one folder, titled Automata Box, is a project that I finished in 2 weeks beginning from when 
-I started this portfolio. Knowing scenic automation was an area of interest for me in technical theatre, I wished to gain experience
+I started this portfolio. Knowing scenic automation was an area of interest for me in technical theatre. I wished to gain experience
 in the underlying principles of it, and so my technical drawings and demonstration are linked in that folder.
